@@ -3,7 +3,7 @@ module github.com/thereisnotime/sdrangel-mcp
 go 1.26.6
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/spf13/cobra v1.10.2
 )
 
